@@ -1,0 +1,219 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191d23">
+  <title>Wire Cap Wrench | KRIVINADIM</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #191d23;
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 440px;
+      margin: 0 auto;
+      padding: 38px 22px 32px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .brand {
+      color: #f2c744;
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 30px;
+      margin: 0 0 10px;
+      letter-spacing: -0.7px;
+    }
+
+    .subtitle {
+      color: #bfc4cc;
+      font-size: 14px;
+      margin: 0;
+    }
+
+    .links {
+      display: grid;
+      gap: 14px;
+    }
+
+    .link {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      min-height: 84px;
+      padding: 18px;
+      border-radius: 12px;
+      background: #2b3139;
+      border: 1px solid #444b55;
+      color: white;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+
+    .link:hover {
+      background: #3a424c;
+    }
+
+    .link:focus-visible {
+      outline: 3px solid #f2c744;
+      outline-offset: 3px;
+    }
+
+    .link.primary {
+      background: #f2c744;
+      color: #191d23;
+      border-color: #f2c744;
+    }
+
+    .link.primary:hover {
+      background: #ffda60;
+    }
+
+    .icon {
+      font-size: 27px;
+      width: 34px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .details {
+      flex: 1;
+    }
+
+    .link-title {
+      display: block;
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .link-subtitle {
+      display: block;
+      font-size: 12px;
+      opacity: 0.75;
+    }
+
+    .arrow {
+      font-size: 24px;
+      font-weight: 300;
+    }
+
+    footer {
+      margin-top: 36px;
+      text-align: center;
+      color: #9299a3;
+      font-size: 12px;
+    }
+
+    .cart-flipped {
+      display: inline-block;
+      transform: scaleX(-1);
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+
+    <header>
+      <div class="brand">KRIVINADIM</div>
+      <h1>Wire Cap Wrench</h1>
+      <p class="subtitle">
+        Product Information &amp; Support
+      </p>
+    </header>
+
+    <nav class="links" aria-label="Product links">
+
+      <a class="link primary"
+         href="#demo">
+        <span class="icon" aria-hidden="true">▶</span>
+        <span class="details">
+          <span class="link-title">Watch Demo Video</span>
+          <span class="link-subtitle">
+            See the tool in action
+          </span>
+        </span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+
+      <a class="link"
+         href="#compatibility">
+        <span class="icon" aria-hidden="true">✓</span>
+        <span class="details">
+          <span class="link-title">
+            Compatible Wire Connectors
+          </span>
+          <span class="link-subtitle">
+            See which wire nuts fit
+          </span>
+        </span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+
+      <a class="link"
+         href="#review">
+        <span class="icon" aria-hidden="true">★</span>
+        <span class="details">
+          <span class="link-title">Leave a Review</span>
+          <span class="link-subtitle">
+            Share your experience
+          </span>
+        </span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+
+      <a class="link" href="/contact/index.html">
+        <span class="icon" aria-hidden="true">✉</span>
+        <span class="details">
+          <span class="link-title">Contact us</span>
+          <span class="link-subtitle">
+            Questions? Talk to us
+          </span>
+        </span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+
+      <a class="link"
+         href="#purchase">
+        <span class="icon cart-flipped" aria-hidden="true">🛒</span>
+        <span class="details">
+          <span class="link-title">Purchase a Wrench</span>
+          <span class="link-subtitle">
+            Shop on Amazon
+          </span>
+        </span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+
+    </nav>
+
+    <footer>
+      Official KRIVINADIM Product Support
+    </footer>
+
+  </main>
+</body>
+</html>
