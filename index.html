@@ -3,9 +3,10 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
   <meta name="theme-color" content="#191d23">
-  <meta name="description" content="Discover the KRIVINADIM Wire Cap Wrench, a purpose-built manual wire connector tool.">
 
   <title>WIRE CAP WRENCH | KRIVINADIM</title>
 
@@ -21,104 +22,127 @@
     body {
       margin: 0;
       background: #191d23;
-      color: white;
+      color: #ffffff;
       font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.5;
+      line-height: 1.6;
     }
 
     a {
+      text-decoration: none;
       color: inherit;
     }
 
     .container {
-      width: min(1120px, 100%);
-      margin: auto;
+      width: 100%;
+      max-width: 1150px;
+      margin: 0 auto;
       padding: 0 24px;
     }
 
+    /* HEADER */
+
     header {
-      border-bottom: 1px solid #363d46;
+      border-bottom: 1px solid #343a43;
+      background: #191d23;
     }
 
-    .navigation {
+    .navbar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 20px;
-      padding-top: 22px;
-      padding-bottom: 22px;
+      gap: 24px;
+      min-height: 82px;
     }
 
     .brand {
-      font-size: 20px;
-      font-weight: 800;
-      letter-spacing: 1.5px;
       color: #f2c744;
-      text-decoration: none;
+      font-weight: 800;
+      font-size: 20px;
+      letter-spacing: 2px;
     }
 
     nav {
       display: flex;
-      gap: 22px;
-      flex-wrap: wrap;
+      align-items: center;
+      gap: 30px;
     }
 
     nav a {
-      color: #d4d7dd;
-      text-decoration: none;
+      color: #d1d5db;
       font-size: 14px;
+      font-weight: 600;
+      transition: color 0.2s;
     }
 
     nav a:hover {
       color: #f2c744;
     }
 
+    a:focus-visible {
+      outline: 3px solid #f2c744;
+      outline-offset: 4px;
+    }
+
+    /* HERO */
+
     .hero {
+      padding: 85px 0;
+    }
+
+    .hero-grid {
       display: grid;
-      grid-template-columns: 1fr 1.1fr;
-      gap: 48px;
+      grid-template-columns: 1fr 1fr;
       align-items: center;
-      padding-top: 80px;
-      padding-bottom: 90px;
+      gap: 55px;
     }
 
     .eyebrow {
-      font-size: 12px;
       color: #f2c744;
-      font-weight: bold;
+      font-size: 13px;
       letter-spacing: 2px;
+      font-weight: 700;
+      margin-bottom: 18px;
     }
 
     h1 {
-      font-size: clamp(42px, 6vw, 76px);
-      line-height: 1.05;
-      letter-spacing: -2px;
-      margin: 20px 0 24px;
+      font-size: clamp(38px, 5vw, 62px);
+      line-height: 1.1;
+      letter-spacing: -1.5px;
+      margin: 0 0 24px;
     }
 
     .description {
-      color: #c2c8d0;
-      font-size: 18px;
-      max-width: 460px;
-      margin-bottom: 30px;
+      color: #bfc4cc;
+      font-size: 17px;
+      max-width: 480px;
+      margin-bottom: 28px;
+    }
+
+    /* PRODUCT PRICE */
+
+    .price-container {
+      margin-bottom: 25px;
     }
 
     .price {
-      font-size: 28px;
-      font-weight: bold;
-      margin-bottom: 24px;
+      color: #ffffff;
+      font-size: 36px;
+      font-weight: 800;
+      line-height: 1.2;
     }
 
+    /* AMAZON BUTTON */
+
     .button {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       padding: 17px 28px;
+      border-radius: 10px;
       background: #f2c744;
       color: #191d23;
-      border-radius: 9px;
+      font-weight: 800;
       font-size: 15px;
-      font-weight: bold;
-      text-decoration: none;
-      text-align: center;
       transition: background 0.2s;
     }
 
@@ -126,107 +150,155 @@
       background: #ffda60;
     }
 
-    .button:focus-visible, a:focus-visible {
-      outline: 3px solid #f2c744;
-      outline-offset: 4px;
+    /* PRODUCT IMAGE */
+
+    .product-image {
+      background: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      padding: 12px;
     }
 
-    .product-photo {
-      background: white;
-      padding: 24px;
-      border-radius: 20px;
-    }
-
-    .product-photo img {
+    .product-image img {
       display: block;
       width: 100%;
       height: auto;
     }
 
-    section.info-section {
-      padding-top: 75px;
-      padding-bottom: 75px;
-      border-top: 1px solid #363d46;
+    /* INFORMATION SECTIONS */
+
+    section.info {
+      padding: 75px 0;
+      border-top: 1px solid #343a43;
+    }
+
+    .section-content {
+      max-width: 850px;
+      margin: 0 auto;
+      text-align: center;
     }
 
     h2 {
-      font-size: clamp(27px, 4vw, 40px);
-      margin: 0 0 15px;
+      font-size: 32px;
+      margin: 0 0 16px;
+      letter-spacing: -0.6px;
     }
 
-    .section-text {
-      color: #c2c8d0;
-      max-width: 650px;
+    .section-description {
+      color: #bfc4cc;
+      font-size: 16px;
       margin-bottom: 28px;
     }
 
+    /* DEMO VIDEO */
+
     .video-placeholder {
-      display: flex;
-      min-height: 320px;
-      justify-content: center;
-      align-items: center;
       background: #2b3139;
-      border: 1px solid #454c55;
-      border-radius: 16px;
+      border: 1px solid #444b55;
+      border-radius: 14px;
+      padding: 75px 20px;
       color: #bfc4cc;
+      font-size: 15px;
       text-align: center;
-      padding: 24px;
     }
+
+    /* COMPATIBILITY LINK */
 
     .secondary-link {
       display: inline-block;
       color: #f2c744;
-      font-weight: bold;
-      text-decoration: none;
-      padding: 10px 0;
+      font-size: 16px;
+      font-weight: 700;
+      margin-top: 8px;
     }
 
+    .secondary-link:hover {
+      color: #ffda60;
+    }
+
+    /* FOOTER */
+
     footer {
-      border-top: 1px solid #363d46;
-      padding: 30px 0;
-      color: #aeb5be;
-      font-size: 14px;
+      border-top: 1px solid #343a43;
+      padding: 32px 0;
+      color: #9299a3;
+      font-size: 13px;
     }
 
     .footer-content {
       display: flex;
+      align-items: center;
       justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 16px;
+      gap: 20px;
     }
 
-    @media (max-width: 760px) {
-      .navigation {
-        align-items: flex-start;
+    footer a {
+      color: #bfc4cc;
+    }
+
+    footer a:hover {
+      color: #f2c744;
+    }
+
+    /* MOBILE SUPPORT */
+
+    @media (max-width: 768px) {
+
+      .navbar {
         flex-direction: column;
+        justify-content: center;
+        padding: 22px 0;
+        gap: 18px;
       }
 
       nav {
-        gap: 16px;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+      }
+
+      nav a {
+        font-size: 13px;
       }
 
       .hero {
-        grid-template-columns: 1fr;
-        gap: 32px;
-        padding-top: 45px;
-        padding-bottom: 60px;
+        padding: 55px 0;
       }
 
-      .product-photo {
-        grid-row: 1;
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .hero-text {
+        text-align: center;
+      }
+
+      .description {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .product-image {
+        max-width: 500px;
+        margin: 0 auto;
       }
 
       h1 {
-        font-size: 46px;
+        font-size: 38px;
       }
 
-      section.info-section {
-        padding-top: 55px;
-        padding-bottom: 55px;
+      h2 {
+        font-size: 27px;
       }
 
-      .video-placeholder {
-        min-height: 210px;
+      section.info {
+        padding: 55px 0;
+      }
+
+      .footer-content {
+        flex-direction: column;
+        text-align: center;
       }
     }
   </style>
@@ -234,95 +306,178 @@
 
 <body>
 
-  <header>
-    <div class="container navigation">
-      <a class="brand" href="/">KRIVINADIM</a>
+  <!-- HEADER -->
 
-      <nav aria-label="Main navigation">
-        <a href="#product">Product</a>
-        <a href="#demo">Demo Video</a>
-        <a href="#compatibility">Compatibility</a>
-        <a href="/contact/index.html">Contact</a>
-      </nav>
+  <header>
+    <div class="container">
+
+      <div class="navbar">
+
+        <a class="brand" href="/">
+          KRIVINADIM
+        </a>
+
+        <!-- NAVIGATION: PRODUCT LINK REMOVED -->
+
+        <nav aria-label="Main navigation">
+
+          <a href="#demo">
+            Demo Video
+          </a>
+
+          <a href="#compatibility">
+            Compatibility
+          </a>
+
+          <a href="/contact/">
+            Contact
+          </a>
+
+        </nav>
+
+      </div>
+
     </div>
   </header>
 
   <main>
 
-    <div class="container">
-      <section class="hero" id="product">
+    <!-- PRODUCT HERO -->
 
-        <div class="hero-content">
-          <div class="eyebrow">
-            MANUAL WIRE CONNECTOR TOOL
+    <section class="hero" id="product">
+      <div class="container">
+
+        <div class="hero-grid">
+
+          <div class="hero-text">
+
+            <div class="eyebrow">
+              MANUAL WIRE CONNECTOR TOOL
+            </div>
+
+            <h1>
+              WIRE CAP<br>
+              WRENCH
+            </h1>
+
+            <p class="description">
+              A manual alternative to drill-powered
+              wire connector tools.
+            </p>
+
+            <!-- REGULAR PRICE -->
+
+            <div class="price-container">
+              <div class="price">
+                $15.99
+              </div>
+            </div>
+
+            <!-- AMAZON PURCHASE BUTTON -->
+
+            <a
+              class="button"
+              href="https://www.amazon.com/dp/B0HP5KWP2S"
+              target="_blank"
+              rel="noopener noreferrer">
+
+              BUY ON AMAZON ↗
+
+            </a>
+
           </div>
 
-          <h1>WIRE CAP WRENCH</h1>
+          <!-- PRODUCT IMAGE -->
 
-          <p class="description">
-            A manual alternative to
-            drill-powered wire connector tools.
-          </p>
+          <div class="product-image">
 
-          <div class="price">$19.99</div>
+            <img
+              src="/Revised_Main.png"
+              alt="KRIVINADIM Wire Cap Wrench"
+              loading="eager">
 
-          <!-- Replace # with your actual Amazon listing URL -->
-          <a class="button" href="#">
-            BUY ON AMAZON ↗
-          </a>
+          </div>
+
         </div>
 
-        <div class="product-photo">
-          <img
-            src="/Revised_Main.png"
-            alt="KRIVINADIM Wire Cap Wrench"
-            width="1160"
-            height="1160">
-        </div>
-
-      </section>
-    </div>
-
-    <section class="info-section" id="demo">
-      <div class="container">
-        <h2>See It in Action</h2>
-
-        <p class="section-text">
-          Watch the Wire Cap Wrench in use.
-        </p>
-
-        <div class="video-placeholder">
-          Product demonstration video coming soon.
-        </div>
       </div>
     </section>
 
-    <section class="info-section" id="compatibility">
+    <!-- DEMO VIDEO -->
+
+    <section class="info" id="demo">
       <div class="container">
-        <h2>Compatible Wire Connectors</h2>
 
-        <p class="section-text">
-          See which wire connectors are compatible
-          with the KRIVINADIM Wire Cap Wrench.
-        </p>
+        <div class="section-content">
 
-        <!-- Replace this link when the chart is ready -->
-        <a class="secondary-link" href="/compatiblewirecaps/home.html">
-          View Compatible Wire Connectors →
-        </a>
+          <h2>
+            See It in Action
+          </h2>
+
+          <p class="section-description">
+            Watch the Wire Cap Wrench in use.
+          </p>
+
+          <div class="video-placeholder">
+            Product demonstration video coming soon.
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- COMPATIBILITY -->
+
+    <section class="info" id="compatibility">
+      <div class="container">
+
+        <div class="section-content">
+
+          <h2>
+            Compatible Wire Connectors
+          </h2>
+
+          <p class="section-description">
+            See which wire connectors are compatible
+            with the KRIVINADIM Wire Cap Wrench.
+          </p>
+
+          <a
+            class="secondary-link"
+            href="/compatiblewirecaps/home">
+
+            View Compatible Wire Connectors →
+
+          </a>
+
+        </div>
+
       </div>
     </section>
 
   </main>
 
+  <!-- FOOTER -->
+
   <footer>
-    <div class="container footer-content">
-      <span>© KRIVINADIM</span>
-      <span>
-        <a href="/contact/index.html">Contact Us</a>
-      </span>
+    <div class="container">
+
+      <div class="footer-content">
+
+        <span>
+          © KRIVINADIM
+        </span>
+
+        <a href="/contact/">
+          Contact Us
+        </a>
+
+      </div>
+
     </div>
   </footer>
 
 </body>
 </html>
+
