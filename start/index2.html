@@ -81,6 +81,8 @@
       outline-offset: 3px;
     }
 
+    /* YELLOW DEMO BUTTON */
+
     .link.primary {
       background: #f2c744;
       color: #191d23;
@@ -100,6 +102,7 @@
 
     .details {
       flex: 1;
+      min-width: 0;
     }
 
     .link-title {
@@ -132,6 +135,8 @@
       transform: scaleX(-1);
     }
 
+    /* MOBILE SUPPORT */
+
     @media (max-width: 360px) {
       h1 {
         font-size: 26px;
@@ -141,32 +146,55 @@
         padding: 15px;
         gap: 12px;
       }
+
+      .link-title {
+        font-size: 15px;
+      }
     }
   </style>
 </head>
 
 <body>
+
   <main class="container">
 
-    <header>
-      <div class="brand">KRIVINADIM</div>
+    <!-- HEADER -->
 
-      <h1>Wire Cap Wrench</h1>
+    <header>
+
+      <div class="brand">
+        KRIVINADIM
+      </div>
+
+      <h1>
+        Wire Cap Wrench
+      </h1>
 
       <p class="subtitle">
-        Product Information
+        Product Information &amp; Support
       </p>
+
     </header>
+
+    <!-- PRODUCT LINKS -->
 
     <nav class="links" aria-label="Product links">
 
-      <!-- DEMO VIDEO BUTTON -->
-      <a class="link primary"
-         href="#demo">
+      <!-- YELLOW DEMO VIDEO BUTTON -->
 
-        <span class="icon" aria-hidden="true">▶</span>
+      <a
+        class="link primary"
+        href="https://www.youtube.com/shorts/dpSadwcn_QM"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+
+        <span class="icon" aria-hidden="true">
+          ▶
+        </span>
 
         <span class="details">
+
           <span class="link-title">
             Watch Demo Video
           </span>
@@ -174,18 +202,28 @@
           <span class="link-subtitle">
             See the tool in action
           </span>
+
         </span>
 
-        <span class="arrow" aria-hidden="true">›</span>
+        <span class="arrow" aria-hidden="true">
+          ›
+        </span>
+
       </a>
 
       <!-- COMPATIBILITY BUTTON -->
-      <a class="link"
-         href="/compatiblewirecaps/index2">
 
-        <span class="icon" aria-hidden="true">✓</span>
+      <a
+        class="link"
+        href="/compatiblewirecaps/index2"
+      >
+
+        <span class="icon" aria-hidden="true">
+          ✓
+        </span>
 
         <span class="details">
+
           <span class="link-title">
             Compatible Wire Connectors
           </span>
@@ -193,18 +231,30 @@
           <span class="link-subtitle">
             See which wire nuts fit
           </span>
+
         </span>
 
-        <span class="arrow" aria-hidden="true">›</span>
+        <span class="arrow" aria-hidden="true">
+          ›
+        </span>
+
       </a>
 
       <!-- AMAZON REVIEW BUTTON -->
-      <a class="link"
-         href="https://www.amazon.com/review/create-review?asin=B0HP5KWP2S">
 
-        <span class="icon" aria-hidden="true">★</span>
+      <a
+        class="link"
+        href="https://www.amazon.com/review/create-review?asin=B0HP5KWP2S"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+
+        <span class="icon" aria-hidden="true">
+          ★
+        </span>
 
         <span class="details">
+
           <span class="link-title">
             Leave a Review
           </span>
@@ -212,19 +262,62 @@
           <span class="link-subtitle">
             Share your experience
           </span>
+
         </span>
 
-        <span class="arrow" aria-hidden="true">›</span>
+        <span class="arrow" aria-hidden="true">
+          ›
+        </span>
+
       </a>
 
-      <!-- PURCHASE BUTTON -->
-      <a class="link"
-         href="#purchase">
+      <!-- CONTACT BUTTON -->
 
-        <span class="icon cart-flipped"
-              aria-hidden="true">🛒</span>
+      <a
+        class="link"
+        href="/contact/index.html"
+      >
+
+        <span class="icon" aria-hidden="true">
+          ✉
+        </span>
 
         <span class="details">
+
+          <span class="link-title">
+            Contact Us
+          </span>
+
+          <span class="link-subtitle">
+            Questions? Talk to us
+          </span>
+
+        </span>
+
+        <span class="arrow" aria-hidden="true">
+          ›
+        </span>
+
+      </a>
+
+      <!-- AMAZON PURCHASE BUTTON -->
+
+      <a
+        class="link"
+        href="https://www.amazon.com/dp/B0HP5KWP2S"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+
+        <span
+          class="icon cart-flipped"
+          aria-hidden="true"
+        >
+          🛒
+        </span>
+
+        <span class="details">
+
           <span class="link-title">
             Purchase a Wrench
           </span>
@@ -232,17 +325,24 @@
           <span class="link-subtitle">
             Shop on Amazon
           </span>
+
         </span>
 
-        <span class="arrow" aria-hidden="true">›</span>
+        <span class="arrow" aria-hidden="true">
+          ›
+        </span>
+
       </a>
 
     </nav>
 
+    <!-- FOOTER -->
+
     <footer>
-      Official KRIVINADIM Product Information
+      Official KRIVINADIM Product Support
     </footer>
 
   </main>
+
 </body>
 </html>
