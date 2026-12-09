@@ -118,7 +118,7 @@
       margin: 0 0 28px;
     }
 
-    /* PRICE */
+    /* REGULAR PRICE */
 
     .price {
       color: #ffffff;
@@ -128,7 +128,7 @@
       margin-bottom: 25px;
     }
 
-    /* AMAZON BUTTON */
+    /* BUTTONS */
 
     .button {
       display: inline-flex;
@@ -168,6 +168,7 @@
     section.info {
       padding: 75px 0;
       border-top: 1px solid #343a43;
+      scroll-margin-top: 20px;
     }
 
     .section-content {
@@ -190,14 +191,40 @@
 
     /* DEMO VIDEO */
 
-    .video-placeholder {
+    .video-container {
+      width: 100%;
+      max-width: 350px;
+      margin: 0 auto;
+      overflow: hidden;
+      border-radius: 14px;
       background: #2b3139;
       border: 1px solid #444b55;
-      border-radius: 14px;
-      padding: 75px 20px;
-      color: #bfc4cc;
+    }
+
+    .video-container iframe {
+      display: block;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      border: 0;
+    }
+
+    .video-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 26px;
+      padding: 14px 24px;
+      border-radius: 10px;
+      background: #f2c744;
+      color: #191d23;
       font-size: 15px;
-      text-align: center;
+      font-weight: 700;
+      transition: background 0.2s;
+    }
+
+    .video-link:hover {
+      background: #ffda60;
     }
 
     /* COMPATIBILITY */
@@ -241,6 +268,7 @@
     /* MOBILE SUPPORT */
 
     @media (max-width: 768px) {
+
       .navbar {
         flex-direction: column;
         justify-content: center;
@@ -300,6 +328,7 @@
     }
 
     @media (max-width: 360px) {
+
       .container {
         padding: 0 18px;
       }
@@ -320,6 +349,12 @@
         font-size: 34px;
       }
     }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
   </style>
 </head>
 
@@ -329,13 +364,14 @@
 
   <header>
     <div class="container">
+
       <div class="navbar">
 
         <a class="brand" href="/">
           KRIVINADIM
         </a>
 
-        <!-- ONLY THREE NAVIGATION LINKS -->
+        <!-- MAIN NAVIGATION -->
 
         <nav class="nav-links" aria-label="Main navigation">
 
@@ -354,12 +390,13 @@
         </nav>
 
       </div>
+
     </div>
   </header>
 
   <main>
 
-    <!-- HERO SECTION -->
+    <!-- PRODUCT HERO -->
 
     <section class="hero">
       <div class="container">
@@ -385,7 +422,7 @@
             <!-- REGULAR PRICE -->
 
             <div class="price">
-              $15.99
+              $19.99
             </div>
 
             <!-- AMAZON PURCHASE BUTTON -->
@@ -433,9 +470,31 @@
             Watch the Wire Cap Wrench in use.
           </p>
 
-          <div class="video-placeholder">
-            Product demonstration video coming soon.
+          <!-- EMBEDDED YOUTUBE SHORT -->
+
+          <div class="video-container">
+
+            <iframe
+              src="https://www.youtube.com/embed/dpSadwcn_QM"
+              title="KRIVINADIM Wire Cap Wrench Demo Video"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+
           </div>
+
+          <!-- DIRECT YOUTUBE VIDEO LINK -->
+
+          <a
+            class="video-link"
+            href="https://www.youtube.com/shorts/dpSadwcn_QM"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            ▶ Watch on YouTube ↗
+          </a>
 
         </div>
 
@@ -494,3 +553,4 @@
 
 </body>
 </html>
+
