@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#191d23">
+
   <title>Leave a Review | KRIVINADIM</title>
 
   <style>
@@ -61,12 +62,6 @@
       border-radius: 12px;
     }
 
-    .star {
-      color: #f2c744;
-      font-size: 42px;
-      margin-bottom: 16px;
-    }
-
     .review-section h2 {
       font-size: 21px;
       margin: 0 0 12px;
@@ -98,6 +93,10 @@
 
     .review-button:hover {
       background: #ffda60;
+    }
+
+    .review-button:active {
+      background: #e4b936;
     }
 
     a:focus-visible {
@@ -142,7 +141,9 @@
 
     <header>
       <div class="brand">KRIVINADIM</div>
+
       <h1>Leave a Review</h1>
+
       <p class="subtitle">
         Your feedback helps us improve our products
         and helps other customers.
@@ -151,19 +152,42 @@
 
     <section class="review-section">
 
-      <h2>How's Your Wrench?</h2>
+      <h2>How Was Your Experience?</h2>
 
       <p>
-        Let us know down below!
+        Thank you for choosing the KRIVINADIM
+        Wire Cap Wrench. We'd love to hear
+        what you think!
       </p>
 
-      <a class="review-button"
-         href="#review"
-         aria-label="Leave a product review">
+      <!-- AMAZON REVIEW BUTTON -->
+      <a
+        class="review-button"
+        href="https://www.amazon.com/review/create-review?asin=B0HP5KWP2S"
+        aria-label="Leave a review on Amazon"
+      >
         ★ &nbsp; Leave a Review
       </a>
+
     </section>
+
+    <footer>
+
+      <!-- BACK TO PRODUCT SUPPORT -->
+      <a
+        class="back-link"
+        href="/start/index2/"
+      >
+        ← Back to Product Support
+      </a>
+
+      <div>
+        Official KRIVINADIM Product Support
+      </div>
+
+    </footer>
 
   </main>
 </body>
 </html>
+
