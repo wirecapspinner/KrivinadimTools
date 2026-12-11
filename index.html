@@ -118,7 +118,7 @@
       margin: 0 0 28px;
     }
 
-    /* REGULAR PRICE */
+    /* PRODUCT PRICE */
 
     .price {
       color: #ffffff;
@@ -128,7 +128,7 @@
       margin-bottom: 25px;
     }
 
-    /* BUTTONS */
+    /* AMAZON BUTTON */
 
     .button {
       display: inline-flex;
@@ -189,42 +189,44 @@
       margin: 0 0 28px;
     }
 
-    /* DEMO VIDEO */
+    /* DEMO VIDEOS */
+
+    .videos {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 55px;
+      margin-top: 35px;
+    }
+
+    .video-item {
+      width: 100%;
+      max-width: 400px;
+      text-align: center;
+    }
+
+    .video-title {
+      color: #f2c744;
+      font-size: 23px;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+      margin: 0 0 18px;
+    }
 
     .video-container {
       width: 100%;
-      max-width: 350px;
-      margin: 0 auto;
       overflow: hidden;
       border-radius: 14px;
       background: #2b3139;
       border: 1px solid #444b55;
     }
 
-    .video-container iframe {
+    .video-container video {
       display: block;
       width: 100%;
-      aspect-ratio: 9 / 16;
-      border: 0;
-    }
-
-    .video-link {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      margin-top: 26px;
-      padding: 14px 24px;
-      border-radius: 10px;
-      background: #f2c744;
-      color: #191d23;
-      font-size: 15px;
-      font-weight: 700;
-      transition: background 0.2s;
-    }
-
-    .video-link:hover {
-      background: #ffda60;
+      height: auto;
+      max-height: 680px;
+      background: #000000;
     }
 
     /* COMPATIBILITY */
@@ -321,6 +323,14 @@
         padding: 55px 0;
       }
 
+      .videos {
+        gap: 45px;
+      }
+
+      .video-title {
+        font-size: 21px;
+      }
+
       .footer-content {
         flex-direction: column;
         text-align: center;
@@ -370,8 +380,6 @@
         <a class="brand" href="/">
           KRIVINADIM
         </a>
-
-        <!-- MAIN NAVIGATION -->
 
         <nav class="nav-links" aria-label="Main navigation">
 
@@ -467,34 +475,67 @@
           </h2>
 
           <p class="section-description">
-            Watch the Wire Cap Wrench in use.
+            Watch the KRIVINADIM Wire Cap Wrench
+            in action with different wire sizes.
           </p>
 
-          <!-- EMBEDDED YOUTUBE SHORT -->
+          <div class="videos">
 
-          <div class="video-container">
+            <!-- FIRST VIDEO: #14 AWG DEMO -->
 
-            <iframe
-              src="https://www.youtube.com/watch?v=oZRAF-N1Yp8"
-              title="KRIVINADIM Wire Cap Wrench Demo Video"
-              loading="lazy"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
+            <div class="video-item">
+
+              <h3 class="video-title">
+                #14 AWG Demo
+              </h3>
+
+              <div class="video-container">
+
+                <video
+                  controls
+                  playsinline
+                  preload="metadata"
+                >
+                  <source
+                    src="/copy_A80302E1-229B-43D1-A9A6-3D2FBFD2368D.mov"
+                    type="video/quicktime"
+                  >
+                  Your browser does not support
+                  video playback.
+                </video>
+
+              </div>
+
+            </div>
+
+            <!-- SECOND VIDEO: #12 AWG DEMO -->
+
+            <div class="video-item">
+
+              <h3 class="video-title">
+                #12 AWG Demo
+              </h3>
+
+              <div class="video-container">
+
+                <video
+                  controls
+                  playsinline
+                  preload="metadata"
+                >
+                  <source
+                    src="/copy_8864A801-4260-4B83-8788-B58E81FBA9FF.mov"
+                    type="video/quicktime"
+                  >
+                  Your browser does not support
+                  video playback.
+                </video>
+
+              </div>
+
+            </div>
 
           </div>
-
-          <!-- DIRECT YOUTUBE VIDEO LINK -->
-
-          <a
-            class="video-link"
-            href="https://www.youtube.com/watch?v=oZRAF-N1Yp8"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            ▶ Watch on YouTube ↗
-          </a>
 
         </div>
 
