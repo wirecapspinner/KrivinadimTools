@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -126,7 +125,30 @@
       font-size: 36px;
       font-weight: 800;
       line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    /* AMAZON COUPON NOTICE */
+
+    .coupon-notice {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      color: #f2c744;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.5;
       margin-bottom: 25px;
+      max-width: 430px;
+    }
+
+    .coupon-icon {
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .coupon-notice strong {
+      font-weight: 800;
     }
 
     /* AMAZON BUTTON */
@@ -306,6 +328,12 @@
         margin-right: auto;
       }
 
+      .coupon-notice {
+        justify-content: center;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
       .product-image {
         max-width: 500px;
         margin: 0 auto;
@@ -357,6 +385,10 @@
       h1 {
         font-size: 34px;
       }
+
+      .coupon-notice {
+        font-size: 13px;
+      }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -373,14 +405,14 @@
 
   <header>
     <div class="container">
-
       <div class="navbar">
 
         <a class="brand" href="/">
           KRIVINADIM
         </a>
 
-        <nav class="nav-links" aria-label="Main navigation">
+        <nav class="nav-links"
+             aria-label="Main navigation">
 
           <a href="#demo">
             Demo Video
@@ -397,7 +429,6 @@
         </nav>
 
       </div>
-
     </div>
   </header>
 
@@ -430,6 +461,23 @@
 
             <div class="price">
               $19.99
+            </div>
+
+            <!-- CHRISTMAS AMAZON COUPON -->
+
+            <div class="coupon-notice">
+
+              <span class="coupon-icon"
+                    aria-hidden="true">
+                ✦
+              </span>
+
+              <span>
+                Get it for <strong>$15.99</strong>
+                with an Amazon coupon through
+                Christmas (December 25)!
+              </span>
+
             </div>
 
             <!-- AMAZON PURCHASE BUTTON -->
@@ -523,7 +571,7 @@
                   preload="metadata"
                 >
                   <source
-                    src="/demo12.mp4"
+                    src="/demo12.mp4?v=2"
                     type="video/mp4"
                   >
                   Your browser does not support
