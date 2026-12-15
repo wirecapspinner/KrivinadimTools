@@ -3,8 +3,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#191d23">
 
   <title>Compatible Wire Connectors | KRIVINADIM</title>
@@ -20,14 +19,14 @@
       background: #191d23;
       color: #ffffff;
       font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.5;
+      line-height: 1.6;
     }
 
     .container {
       width: 100%;
-      max-width: 850px;
+      max-width: 820px;
       margin: 0 auto;
-      padding: 38px 20px 32px;
+      padding: 38px 20px 35px;
     }
 
     /* HEADER */
@@ -47,8 +46,9 @@
 
     h1 {
       font-size: 30px;
+      line-height: 1.2;
       margin: 0 0 12px;
-      letter-spacing: -0.7px;
+      letter-spacing: -0.5px;
     }
 
     .subtitle {
@@ -57,172 +57,165 @@
       margin: 0;
     }
 
-    /* PRODUCT IMAGE */
+    /* REFERENCE IMAGE */
 
-    .image-section {
-      max-width: 480px;
-      margin: 0 auto 30px;
-      text-align: center;
+    .image-panel {
+      background: #2b3139;
+      border: 1px solid #444b55;
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 25px;
     }
 
-    .image-section img {
+    .image-panel img {
       display: block;
       width: 100%;
       height: auto;
-      border-radius: 12px;
+      border-radius: 8px;
     }
-
-    /* IMAGE NOTE */
 
     .image-note {
       color: #bfc4cc;
       font-size: 12px;
       text-align: center;
+      margin: 14px 0 0;
+    }
+
+    /* NOTE ABOVE CHART */
+
+    .chart-note {
+      color: #f2c744;
+      font-size: 14px;
+      font-weight: 600;
+      text-align: center;
       line-height: 1.6;
-      margin: 12px 0 0;
+      margin: 0 0 18px;
     }
 
     /* COMPATIBILITY TABLE */
 
-    .table-container {
-      background: #2b3139;
-      border: 1px solid #444b55;
+    .table-wrapper {
+      overflow-x: auto;
       border-radius: 12px;
-      overflow: hidden;
+      border: 1px solid #444b55;
     }
 
     table {
       width: 100%;
       border-collapse: collapse;
-      table-layout: fixed;
+      background: #2b3139;
+      text-align: left;
     }
 
     thead {
-      background: #343b45;
+      background: #f2c744;
+      color: #191d23;
     }
 
     th {
-      color: #f2c744;
-      font-size: 13px;
+      padding: 15px 14px;
+      font-size: 14px;
       font-weight: 800;
-      text-align: left;
-      padding: 16px 15px;
-      letter-spacing: 0.3px;
     }
 
     td {
-      padding: 15px;
-      font-size: 13px;
-      color: #e1e4e8;
-      border-top: 1px solid #444b55;
-      overflow-wrap: anywhere;
+      padding: 13px 14px;
+      font-size: 14px;
+      border-bottom: 1px solid #444b55;
+      vertical-align: top;
     }
 
-    th:nth-child(1),
-    td:nth-child(1) {
-      width: 27%;
+    tbody tr:last-child td {
+      border-bottom: none;
     }
 
-    th:nth-child(2),
-    td:nth-child(2) {
-      width: 48%;
+    tbody tr:nth-child(even) {
+      background: #242a31;
     }
 
-    th:nth-child(3),
-    td:nth-child(3) {
-      width: 25%;
-    }
-
-    tbody tr:hover {
-      background: #343b45;
-    }
-
-    /* BRAND HEADINGS */
-
-    .brand-row td {
-      background: #222830;
+    td:first-child {
       color: #f2c744;
+      font-weight: 700;
+    }
+
+    /* WORKING LIST NOTE */
+
+    .working-list-note {
+      color: #bfc4cc;
+      font-size: 13px;
+      line-height: 1.7;
+      text-align: center;
+      margin: 22px 0;
+    }
+
+    /* BRAND DISCLAIMER */
+
+    .disclaimer {
+      border-top: 1px solid #444b55;
+      margin-top: 25px;
+      padding-top: 20px;
+      color: #9299a3;
+      font-size: 12px;
+      line-height: 1.7;
+      text-align: center;
+    }
+
+    /* BACK BUTTON */
+
+    .back-container {
+      text-align: center;
+      margin-top: 32px;
+    }
+
+    .back-link {
+      display: inline-block;
+      padding: 14px 22px;
+      border-radius: 9px;
+      background: #f2c744;
+      color: #191d23;
       font-weight: 800;
       font-size: 14px;
-      padding: 13px 15px;
-      letter-spacing: 0.3px;
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      background: #ffda60;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #ffffff;
+      outline-offset: 4px;
     }
 
     /* FOOTER */
 
     footer {
-      margin-top: 36px;
       text-align: center;
+      margin-top: 30px;
       color: #9299a3;
       font-size: 12px;
     }
 
-    .back-link {
-      display: inline-block;
-      color: #bfc4cc;
-      text-decoration: none;
-      margin-bottom: 18px;
-      font-size: 13px;
-    }
-
-    .back-link:hover {
-      color: #f2c744;
-      text-decoration: underline;
-    }
-
-    a:focus-visible {
-      outline: 3px solid #f2c744;
-      outline-offset: 3px;
-    }
-
     /* MOBILE SUPPORT */
 
-    @media (max-width: 600px) {
-      .container {
-        padding: 30px 12px;
-      }
-
+    @media (max-width: 480px) {
       h1 {
         font-size: 25px;
       }
 
-      .image-section {
-        margin-bottom: 26px;
+      .container {
+        padding: 30px 12px;
       }
 
-      .image-note {
-        font-size: 12px;
-        padding: 0 5px;
-      }
-
-      th {
-        font-size: 12px;
-        padding: 12px 8px;
-      }
-
+      th,
       td {
         font-size: 12px;
-        padding: 12px 8px;
+        padding: 11px 8px;
       }
 
-      .brand-row td {
+      .chart-note {
         font-size: 13px;
-        padding: 12px 8px;
-      }
-
-      th:nth-child(1),
-      td:nth-child(1) {
-        width: 25%;
-      }
-
-      th:nth-child(2),
-      td:nth-child(2) {
-        width: 49%;
-      }
-
-      th:nth-child(3),
-      td:nth-child(3) {
-        width: 26%;
+        padding: 0 8px;
       }
     }
   </style>
@@ -245,52 +238,52 @@
       </h1>
 
       <p class="subtitle">
-        Wire Cap Wrench — Connector Reference
+        Wire Cap Wrench
       </p>
 
     </header>
 
-    <!-- CONNECTOR IMAGE -->
+    <!-- CONNECTOR REFERENCE IMAGE -->
 
-    <div class="image-section">
+    <section class="image-panel">
 
       <img
-        src="/Colorful Wire Caps Workshop Display.png"
-        alt="KRIVINADIM Wire Cap Wrench connector reference"
-        loading="lazy"
+        src="/Colorful%20Wire%20Caps%20Workshop%20Display.png"
+        alt="Assorted colored wire connectors for reference"
       >
 
-      <!-- IMAGE NOTE -->
-
       <p class="image-note">
-        Note: Image is for reference only.
+        The image is for reference only.
         Not all wire connectors listed in the chart
-        are pictured. Chart is not completely exhaustive of compatible wire cap types. 
+        are pictured.
       </p>
 
-    </div>
+    </section>
 
-    <!-- COMPATIBILITY TABLE -->
+    <!-- NOTE ABOVE CHART -->
 
-    <div class="table-container">
+    <p class="chart-note">
+      Chart may not exhaustively list every
+      compatible wire connector.
+    </p>
+
+    <!-- COMPATIBILITY CHART -->
+
+    <div class="table-wrapper">
 
       <table>
 
         <thead>
           <tr>
-            <th scope="col">Brand</th>
-            <th scope="col">Model / Series</th>
-            <th scope="col">Color</th>
+            <th>Brand</th>
+            <th>Model / Series</th>
+            <th>Color</th>
           </tr>
         </thead>
 
         <tbody>
 
           <!-- IDEAL -->
-
-          <tr class="brand-row">
-            <td colspan="3">IDEAL</td>
-          </tr>
 
           <tr>
             <td>IDEAL</td>
@@ -330,10 +323,6 @@
 
           <!-- HEAVY POWER -->
 
-          <tr class="brand-row">
-            <td colspan="3">Heavy Power</td>
-          </tr>
-
           <tr>
             <td>Heavy Power</td>
             <td>P4</td>
@@ -360,10 +349,6 @@
 
           <!-- GARDNER BENDER -->
 
-          <tr class="brand-row">
-            <td colspan="3">Gardner Bender</td>
-          </tr>
-
           <tr>
             <td>Gardner Bender</td>
             <td>GB-4</td>
@@ -378,10 +363,6 @@
 
           <!-- COMMERCIAL ELECTRIC -->
 
-          <tr class="brand-row">
-            <td colspan="3">Commercial Electric</td>
-          </tr>
-
           <tr>
             <td>Commercial Electric</td>
             <td>P11 (EWY)</td>
@@ -390,10 +371,6 @@
 
           <!-- KING INNOVATION -->
 
-          <tr class="brand-row">
-            <td colspan="3">King Innovation</td>
-          </tr>
-
           <tr>
             <td>King Innovation</td>
             <td>DryConn Aqua/Red</td>
@@ -401,10 +378,6 @@
           </tr>
 
           <!-- 3M -->
-
-          <tr class="brand-row">
-            <td colspan="3">3M</td>
-          </tr>
 
           <tr>
             <td>3M</td>
@@ -430,21 +403,38 @@
 
     </div>
 
+    <!-- WORKING REFERENCE LIST NOTE -->
+
+    <p class="working-list-note">
+      This compatibility chart is a working reference
+      list and may be updated as additional connector
+      models are verified.
+    </p>
+
+    <!-- DISCLAIMER -->
+
+    <div class="disclaimer">
+      KRIVINADIM and Wire Cap Spinner are not
+      affiliated with, endorsed by, or associated
+      with the third-party brands listed or pictured.
+      All third-party trademarks belong to their
+      respective owners.
+    </div>
+
+    <!-- BACK TO HOMEPAGE -->
+
+    <div class="back-container">
+
+      <a class="back-link" href="/">
+        ← Back to Homepage
+      </a>
+
+    </div>
+
     <!-- FOOTER -->
 
     <footer>
-
-      <a
-        class="back-link"
-        href="/index"
-      >
-        ← Back to Home page
-      </a>
-
-      <div>
-        Home
-      </div>
-
+      Official KRIVINADIM Product Information
     </footer>
 
   </main>
