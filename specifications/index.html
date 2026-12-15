@@ -1,10 +1,10 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191d23">
 
   <title>Product Specifications | KRIVINADIM</title>
 
@@ -15,7 +15,6 @@
 
     body {
       margin: 0;
-      min-height: 100vh;
       background: #191d23;
       color: #ffffff;
       font-family: Arial, Helvetica, sans-serif;
@@ -24,14 +23,14 @@
 
     .container {
       width: 100%;
-      max-width: 650px;
-      margin: 0 auto;
-      padding: 38px 22px 32px;
+      max-width: 760px;
+      margin: auto;
+      padding: 38px 20px 35px;
     }
 
     header {
       text-align: center;
-      margin-bottom: 36px;
+      margin-bottom: 30px;
     }
 
     .brand {
@@ -44,13 +43,19 @@
 
     h1 {
       font-size: 30px;
-      margin: 0 0 12px;
+      margin: 0 0 10px;
     }
 
     .subtitle {
       color: #bfc4cc;
       font-size: 14px;
       margin: 0;
+    }
+
+    h2 {
+      font-size: 20px;
+      margin: 32px 0 15px;
+      text-align: center;
     }
 
     /* SPECIFICATIONS TABLE */
@@ -64,10 +69,10 @@
 
     .spec-row {
       display: flex;
-      align-items: flex-start;
       justify-content: space-between;
-      gap: 20px;
-      padding: 20px;
+      align-items: flex-start;
+      gap: 18px;
+      padding: 17px 19px;
       border-bottom: 1px solid #444b55;
     }
 
@@ -77,21 +82,70 @@
 
     .spec-label {
       color: #bfc4cc;
-      font-size: 15px;
+      font-size: 14px;
     }
 
     .spec-value {
-      color: #ffffff;
-      font-size: 15px;
+      font-size: 14px;
       font-weight: 700;
       text-align: right;
+    }
+
+    /* MEASUREMENT DIAGRAM */
+
+    .diagram-panel {
+      background: #2b3139;
+      border: 1px solid #444b55;
+      border-radius: 12px;
+      padding: 10px;
+      margin-top: 25px;
+    }
+
+    .diagram-panel img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 7px;
+    }
+
+    /* SUPPORTING MEASUREMENT PHOTOS */
+
+    .photo-panel {
+      background: #2b3139;
+      border: 1px solid #444b55;
+      border-radius: 12px;
+      padding: 15px;
+      margin-top: 18px;
+    }
+
+    .photo-panel h3 {
+      text-align: center;
+      color: #f2c744;
+      font-size: 16px;
+      margin: 0 0 12px;
+    }
+
+    .photo-panel img {
+      display: block;
+      width: 100%;
+      max-width: 520px;
+      height: auto;
+      margin: auto;
+      border-radius: 7px;
+    }
+
+    .photo-caption {
+      color: #bfc4cc;
+      text-align: center;
+      font-size: 12px;
+      margin: 12px 0 0;
     }
 
     /* COMPATIBILITY BUTTON */
 
     .compatibility-link {
       display: block;
-      margin-top: 28px;
+      margin-top: 30px;
       padding: 16px 20px;
       border-radius: 10px;
       background: #f2c744;
@@ -109,7 +163,7 @@
     /* FOOTER */
 
     footer {
-      margin-top: 36px;
+      margin-top: 35px;
       text-align: center;
       color: #9299a3;
       font-size: 12px;
@@ -119,7 +173,7 @@
       display: inline-block;
       color: #bfc4cc;
       text-decoration: none;
-      margin-bottom: 18px;
+      margin-bottom: 17px;
       font-size: 13px;
     }
 
@@ -133,18 +187,26 @@
     }
 
     @media (max-width: 480px) {
+      .container {
+        padding: 30px 12px;
+      }
+
       h1 {
         font-size: 26px;
       }
 
       .spec-row {
-        padding: 16px 13px;
-        gap: 12px;
+        padding: 15px 12px;
+        gap: 10px;
       }
 
       .spec-label,
       .spec-value {
-        font-size: 13px;
+        font-size: 12px;
+      }
+
+      h2 {
+        font-size: 18px;
       }
     }
   </style>
@@ -154,70 +216,108 @@
 
   <main class="container">
 
+    <!-- HEADER -->
+
     <header>
+      <div class="brand">KRIVINADIM</div>
 
-      <div class="brand">
-        KRIVINADIM
-      </div>
+      <h1>Product Specifications</h1>
 
-      <h1>
-        Product Specifications
-      </h1>
-
-      <p class="subtitle">
-        Wire Cap Wrench / Original Spinner
-      </p>
-
+      <p class="subtitle">Wire Cap Wrench</p>
     </header>
 
-    <!-- PRODUCT SPECIFICATIONS -->
+    <!-- SPECIFICATIONS -->
 
     <section class="specifications"
              aria-label="Product specifications">
 
       <div class="spec-row">
-        <span class="spec-label">
-          Dimensions
-        </span>
-
+        <span class="spec-label">Overall Dimensions</span>
         <span class="spec-value">
           5.63 × 3.43 × 1.3 inches
         </span>
       </div>
 
       <div class="spec-row">
-        <span class="spec-label">
-          Weight
-        </span>
-
+        <span class="spec-label">Head Dimensions</span>
         <span class="spec-value">
-          4.2 ounces
+          2.76 × 0.98 × 0.47 inches
         </span>
       </div>
 
       <div class="spec-row">
-        <span class="spec-label">
-          Head Material
-        </span>
-
-        <span class="spec-value">
-          PBT Plastic
-        </span>
+        <span class="spec-label">Handle Length</span>
+        <span class="spec-value">4.41 inches</span>
       </div>
 
       <div class="spec-row">
-        <span class="spec-label">
-          Handle Material
-        </span>
+        <span class="spec-label">Handle Diameter</span>
+        <span class="spec-value">1.18 inches</span>
+      </div>
 
-        <span class="spec-value">
-          PVC &amp; TPE
-        </span>
+      <div class="spec-row">
+        <span class="spec-label">Weight</span>
+        <span class="spec-value">4.2 ounces</span>
+      </div>
+
+      <div class="spec-row">
+        <span class="spec-label">Head Material</span>
+        <span class="spec-value">PBT Plastic</span>
+      </div>
+
+      <div class="spec-row">
+        <span class="spec-label">Handle Material</span>
+        <span class="spec-value">PVC &amp; TPE</span>
       </div>
 
     </section>
 
-    <!-- LINK TO COMPATIBILITY PAGE -->
+    <!-- DIMENSIONAL DIAGRAM -->
+
+    <h2>Product Dimensions</h2>
+
+    <div class="diagram-panel">
+      <img
+        src="/wire-cap-wrench-dimensions.png"
+        alt="KRIVINADIM Wire Cap Wrench side and top measurement diagrams"
+      >
+    </div>
+
+    <!-- ORIGINAL HEAD MEASUREMENT PHOTO -->
+
+    <section class="photo-panel">
+
+      <h3>Head Dimensions</h3>
+
+      <img
+        src="/29483.png"
+        alt="Original KRIVINADIM Wire Cap Wrench head measurement photograph"
+      >
+
+      <p class="photo-caption">
+        Reference photograph showing the head dimensions.
+      </p>
+
+    </section>
+
+    <!-- ORIGINAL HANDLE DIAMETER PHOTO -->
+
+    <section class="photo-panel">
+
+      <h3>Handle Diameter</h3>
+
+      <img
+        src="/109824.png"
+        alt="Original KRIVINADIM Wire Cap Wrench handle diameter measurement photograph"
+      >
+
+      <p class="photo-caption">
+        Reference photograph showing the handle diameter.
+      </p>
+
+    </section>
+
+    <!-- COMPATIBILITY LINK -->
 
     <a
       class="compatibility-link"
