@@ -64,7 +64,7 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 30px;
+      gap: 26px;
     }
 
     .nav-links a {
@@ -118,7 +118,7 @@
       margin: 0 0 28px;
     }
 
-    /* PRODUCT PRICE */
+    /* PRICE */
 
     .price {
       color: #ffffff;
@@ -128,7 +128,7 @@
       margin-bottom: 10px;
     }
 
-    /* AMAZON COUPON NOTICE */
+    /* AMAZON COUPON */
 
     .coupon-notice {
       display: flex;
@@ -186,7 +186,7 @@
       height: auto;
     }
 
-    /* INFORMATION SECTIONS */
+    /* SECTIONS */
 
     section.info {
       padding: 75px 0;
@@ -232,7 +232,6 @@
       color: #f2c744;
       font-size: 23px;
       font-weight: 800;
-      letter-spacing: -0.3px;
       margin: 0 0 18px;
     }
 
@@ -293,6 +292,7 @@
     /* MOBILE SUPPORT */
 
     @media (max-width: 768px) {
+
       .navbar {
         flex-direction: column;
         justify-content: center;
@@ -303,7 +303,7 @@
       .nav-links {
         justify-content: center;
         flex-wrap: wrap;
-        gap: 18px;
+        gap: 16px 20px;
       }
 
       .nav-links a {
@@ -366,6 +366,7 @@
     }
 
     @media (max-width: 360px) {
+
       .container {
         padding: 0 18px;
       }
@@ -375,7 +376,7 @@
       }
 
       .nav-links {
-        gap: 14px;
+        gap: 12px 16px;
       }
 
       .nav-links a {
@@ -405,6 +406,7 @@
 
   <header>
     <div class="container">
+
       <div class="navbar">
 
         <a class="brand" href="/">
@@ -413,6 +415,10 @@
 
         <nav class="nav-links"
              aria-label="Main navigation">
+
+          <a href="/specifications/">
+            Specifications
+          </a>
 
           <a href="#demo">
             Demo Video
@@ -429,6 +435,7 @@
         </nav>
 
       </div>
+
     </div>
   </header>
 
@@ -457,24 +464,30 @@
               wire connector tools.
             </p>
 
-            <!-- REGULAR PRICE -->
+            <!-- PRICE -->
 
             <div class="price">
               $19.99
             </div>
 
-            <!-- CHRISTMAS AMAZON COUPON -->
+            <!-- CHRISTMAS COUPON -->
 
             <div class="coupon-notice">
-  <span class="coupon-icon" aria-hidden="true">✦</span>
-  <span>
-    <strong>Christmas Offer:</strong>
-    Save $3.99 by applying the coupon on the
-    Amazon product page. Pay just
-    <strong>$15.99</strong> through December 25!
-  </span>
-</div>
-            <!-- AMAZON PURCHASE BUTTON -->
+
+              <span class="coupon-icon"
+                    aria-hidden="true">✦</span>
+
+              <span>
+                <strong>Christmas Offer:</strong>
+                Save $4 by applying the coupon on
+                the Amazon product page. Pay just
+                <strong>$15.99</strong>
+                through December 25!
+              </span>
+
+            </div>
+
+            <!-- AMAZON BUTTON -->
 
             <a
               class="button"
@@ -522,7 +535,7 @@
 
           <div class="videos">
 
-            <!-- FIRST VIDEO: #14 AWG -->
+            <!-- #14 AWG -->
 
             <div class="video-item">
 
@@ -532,24 +545,25 @@
 
               <div class="video-container">
 
-                <video
-                  controls
-                  playsinline
-                  preload="metadata"
-                >
+                <video controls
+                       playsinline
+                       preload="metadata">
+
                   <source
                     src="/demo14.mp4"
                     type="video/mp4"
                   >
+
                   Your browser does not support
                   video playback.
+
                 </video>
 
               </div>
 
             </div>
 
-            <!-- SECOND VIDEO: #12 AWG -->
+            <!-- #12 AWG -->
 
             <div class="video-item">
 
@@ -559,17 +573,18 @@
 
               <div class="video-container">
 
-                <video
-                  controls
-                  playsinline
-                  preload="metadata"
-                >
+                <video controls
+                       playsinline
+                       preload="metadata">
+
                   <source
                     src="/demo12.mp4?v=2"
                     type="video/mp4"
                   >
+
                   Your browser does not support
                   video playback.
+
                 </video>
 
               </div>
@@ -599,10 +614,8 @@
             with the KRIVINADIM Wire Cap Wrench.
           </p>
 
-          <a
-            class="secondary-link"
-            href="/compatiblewirecaps/home"
-          >
+          <a class="secondary-link"
+             href="/compatiblewirecaps/home">
             View Compatible Wire Connectors →
           </a>
 
@@ -635,4 +648,3 @@
 
 </body>
 </html>
-
