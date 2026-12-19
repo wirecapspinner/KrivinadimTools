@@ -94,49 +94,74 @@
 
     /* COMPATIBILITY TABLE */
 
-    .table-wrapper {
-      overflow-x: auto;
-      border-radius: 12px;
+   /* COMPATIBILITY TABLE */
+
+    .table-container {
+      background: #2b3139;
       border: 1px solid #444b55;
+      border-radius: 12px;
+      overflow: hidden;
     }
 
     table {
       width: 100%;
       border-collapse: collapse;
-      background: #2b3139;
-      text-align: left;
+      table-layout: fixed;
     }
 
     thead {
-      background: #f2c744;
-      color: #191d23;
+      background: #343b45;
     }
 
     th {
-      padding: 15px 14px;
-      font-size: 14px;
+      color: #f2c744;
+      font-size: 13px;
       font-weight: 800;
+      text-align: left;
+      padding: 16px 15px;
+      letter-spacing: 0.3px;
     }
 
     td {
-      padding: 13px 14px;
-      font-size: 14px;
-      border-bottom: 1px solid #444b55;
-      vertical-align: top;
+      padding: 15px;
+      font-size: 13px;
+      color: #e1e4e8;
+      border-top: 1px solid #444b55;
+      overflow-wrap: anywhere;
     }
 
-    tbody tr:last-child td {
-      border-bottom: none;
+    th:nth-child(1),
+    td:nth-child(1) {
+      width: 27%;
     }
 
-    tbody tr:nth-child(even) {
-      background: #242a31;
+    th:nth-child(2),
+    td:nth-child(2) {
+      width: 48%;
     }
 
-    td:first-child {
+    th:nth-child(3),
+    td:nth-child(3) {
+      width: 25%;
+    }
+
+    tbody tr:hover {
+      background: #343b45;
+    }
+
+    /* BRAND HEADINGS */
+
+    .brand-row td {
+      background: #222830;
       color: #f2c744;
-      font-weight: 700;
+      font-weight: 800;
+      font-size: 14px;
+      padding: 13px 15px;
+      letter-spacing: 0.3px;
     }
+
+   
+   
 
     /* WORKING LIST NOTE */
 
@@ -190,32 +215,80 @@
     /* FOOTER */
 
     footer {
+      margin-top: 36px;
       text-align: center;
-      margin-top: 30px;
       color: #9299a3;
       font-size: 12px;
     }
 
-    /* MOBILE SUPPORT */
+    .back-link {
+      display: inline-block;
+      color: #bfc4cc;
+      text-decoration: none;
+      margin-bottom: 18px;
+      font-size: 13px;
+    }
 
-    @media (max-width: 480px) {
-      h1 {
-        font-size: 25px;
-      }
+    .back-link:hover {
+      color: #f2c744;
+      text-decoration: underline;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #f2c744;
+      outline-offset: 3px;
+    }
+
+
+   /* MOBILE SUPPORT */
+
+    @media (max-width: 600px) {
 
       .container {
         padding: 30px 12px;
       }
 
-      th,
-      td {
-        font-size: 12px;
-        padding: 11px 8px;
+      h1 {
+        font-size: 25px;
       }
 
-      .chart-note {
+      .image-section {
+        margin-bottom: 26px;
+      }
+
+      .image-note {
+        font-size: 12px;
+        padding: 0 5px;
+      }
+
+      th {
+        font-size: 12px;
+        padding: 12px 8px;
+      }
+
+      td {
+        font-size: 12px;
+        padding: 12px 8px;
+      }
+
+      .brand-row td {
         font-size: 13px;
-        padding: 0 8px;
+        padding: 12px 8px;
+      }
+
+      th:nth-child(1),
+      td:nth-child(1) {
+        width: 25%;
+      }
+
+      th:nth-child(2),
+      td:nth-child(2) {
+        width: 49%;
+      }
+
+      th:nth-child(3),
+      td:nth-child(3) {
+        width: 26%;
       }
     }
   </style>
